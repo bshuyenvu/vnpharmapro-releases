@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "package": "cloud.huyenvu.pharma",
- "versionCode": 650,
- "versionName": "6.5.0",
+ "versionCode": 730,
+ "versionName": "7.3.0",
  "minSdk": 23,
- "apk": "https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_6.5.0.apk",
- "sha256": "9bf6a9467d83cc93f3a6dd61fbc5f132d9a621b34bd9ca8db8ab28fdb9d94619",
- "bytes": 2372072,
+ "apk": "https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.3.0.apk",
+ "sha256": "3a8b1af2f36dfee61872123bef0e5758afadc696675b8d001f92a9ab0907339d",
+ "bytes": 2642716,
  "published": "2026-12-12",
  "notes": [
-  "Cập nhật ứng dụng từ xa: tự kiểm tra mỗi ngày, cài bản mới ngay trong app",
-  "Nhãn Đã duyệt, Bản nháp, Có sơ đồ trong kết quả tìm kiếm",
-  "Xem trước sơ đồ ngay trong trang thuật ngữ",
-  "633 thuật ngữ, 46 hình, 21 chuyên ngành"
+  "Giao diện mới: thanh điều hướng có biểu tượng, trang thuật ngữ toàn màn hình, thư viện sơ đồ dạng lưới",
+  "Tab Dược lý: chương, chủ đề, nhóm thuốc và 67 chuyên luận có đánh dấu",
+  "61 bệnh lý theo ICD-10 có chẩn đoán phân biệt, dấu hiệu nguy hiểm, theo dõi",
+  "Thêm 30 mục kháng sinh và 4 sơ đồ mới; toàn bộ nội dung đã được duyệt chuyên môn"
  ]
 }
