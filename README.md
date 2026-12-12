@@ -1,16 +1,17 @@
 # VNPharmaPro — Thư viện thuật ngữ y dược ngoại tuyến
 
-**Phiên bản mới nhất: 7.7.0** (mã 770, phát hành 2026-12-12)
+**Phiên bản mới nhất: 7.8.0** (mã 780, phát hành 2026-12-12)
 
-[Tải APK](https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.7.0.apk) · 4.5 MB · Android 6.0 trở lên
+[Tải APK](https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.8.0.apk) · 4.6 MB · Android 6.0 trở lên
 
-SHA-256: `d920e07527c4192afb4a006b2104258f7a8149056f81bdf689443d716d5fabf0`
+SHA-256: `ef54bac25877c4a0c8f80d4574d663ff91c75a342e99b4f6281d7001e2a11cb0`
 
 ## Thay đổi
-- Thêm 33 bệnh ICD-10 (tổng 110): tim mạch, thần kinh, hô hấp, tiêu hóa – gan, thận – nội tiết, nhiễm trùng nhiệt đới (Whitmore, leptospira, sốt mò, thương hàn, uốn ván), rắn độc cắn, ngộ độc methanol
-- Thêm 20 sơ đồ lưu đồ tiếp cận bệnh (tổng 103 sơ đồ)
-- Toàn bộ 110 chuyên luận bệnh và các gói sơ đồ đã được duyệt chuyên môn
-- Liên kết bệnh – thuốc mở rộng; lối tắt Công cụ ICU cho block nhĩ thất và hạ kali máu
+- Thêm 32 chuyên luận thuốc (tổng 99) kèm liều người lớn: hồi sức – cấp cứu, sản khoa, tim mạch, corticoid, chống nôn, kháng nấm – kháng virus
+- Thêm 39 bệnh ICD-10 (tổng 149): Nhi, Sản, Ngoại, ICU – Nội
+- Toàn bộ nội dung đã duyệt chuyên môn
+- Hướng dẫn chọn mã con ICD-10 cho Dengue (A97), Whitmore (A24), huyết khối tĩnh mạch sâu (I80)
+- Cập nhật thông tin giới thiệu tác giả
 
 ## Cài đặt và cập nhật
 1. Lần đầu: tải APK, cho phép trình duyệt cài ứng dụng không qua cửa hàng, rồi mở tệp để cài.
