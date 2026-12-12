@@ -1,0 +1,17 @@
+{
+ "schema": 1,
+ "package": "cloud.huyenvu.pharma",
+ "versionCode": 650,
+ "versionName": "6.5.0",
+ "minSdk": 23,
+ "apk": "https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_6.5.0.apk",
+ "sha256": "9bf6a9467d83cc93f3a6dd61fbc5f132d9a621b34bd9ca8db8ab28fdb9d94619",
+ "bytes": 2372072,
+ "published": "2026-12-12",
+ "notes": [
+  "Cập nhật ứng dụng từ xa: tự kiểm tra mỗi ngày, cài bản mới ngay trong app",
+  "Nhãn Đã duyệt, Bản nháp, Có sơ đồ trong kết quả tìm kiếm",
+  "Xem trước sơ đồ ngay trong trang thuật ngữ",
+  "633 thuật ngữ, 46 hình, 21 chuyên ngành"
+ ]
+}
