@@ -1,17 +1,18 @@
 {
  "schema": 1,
  "package": "cloud.huyenvu.pharma",
- "versionCode": 730,
- "versionName": "7.3.0",
+ "versionCode": 760,
+ "versionName": "7.6.0",
  "minSdk": 23,
- "apk": "https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.3.0.apk",
- "sha256": "3a8b1af2f36dfee61872123bef0e5758afadc696675b8d001f92a9ab0907339d",
- "bytes": 2642716,
+ "apk": "https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.6.0.apk",
+ "sha256": "6ea2bbfc9bc6771b3337d27a9935b9075bf2194d3808e8e9ed68b691a219e931",
+ "bytes": 3964169,
  "published": "2026-12-12",
  "notes": [
-  "Giao diện mới: thanh điều hướng có biểu tượng, trang thuật ngữ toàn màn hình, thư viện sơ đồ dạng lưới",
-  "Tab Dược lý: chương, chủ đề, nhóm thuốc và 67 chuyên luận có đánh dấu",
-  "61 bệnh lý theo ICD-10 có chẩn đoán phân biệt, dấu hiệu nguy hiểm, theo dõi",
-  "Thêm 30 mục kháng sinh và 4 sơ đồ mới; toàn bộ nội dung đã được duyệt chuyên môn"
+  "Liều dùng người lớn cho 67 chuyên luận thuốc: liều theo chỉ định, thời gian điều trị, liều tối đa, chỉnh liều suy thận – suy gan – người cao tuổi (đã duyệt)",
+  "Chống chỉ định chia hai mức tuyệt đối và thận trọng; xử trí quá liều",
+  "Công cụ ICU thêm aminophylin (Diaphyllin) và salbutamol truyền tĩnh mạch, 19 thuốc (đã duyệt)",
+  "Sơ đồ hiển thị full màn hình, tự co giãn theo thiết bị, chụm phóng to, vuốt chuyển hình",
+  "Bệnh lý chuyên sâu và gói sơ đồ 008 vẫn là bản nháp chờ thẩm định"
  ]
 }

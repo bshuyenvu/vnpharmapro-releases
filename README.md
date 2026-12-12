@@ -1,16 +1,17 @@
 # VNPharmaPro — Thư viện thuật ngữ y dược ngoại tuyến
 
-**Phiên bản mới nhất: 7.3.0** (mã 730, phát hành 2026-12-12)
+**Phiên bản mới nhất: 7.6.0** (mã 760, phát hành 2026-12-12)
 
-[Tải APK](https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.3.0.apk) · 2.5 MB · Android 6.0 trở lên
+[Tải APK](https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.6.0.apk) · 3.8 MB · Android 6.0 trở lên
 
-SHA-256: `3a8b1af2f36dfee61872123bef0e5758afadc696675b8d001f92a9ab0907339d`
+SHA-256: `6ea2bbfc9bc6771b3337d27a9935b9075bf2194d3808e8e9ed68b691a219e931`
 
 ## Thay đổi
-- Giao diện mới: thanh điều hướng có biểu tượng, trang thuật ngữ toàn màn hình, thư viện sơ đồ dạng lưới
-- Tab Dược lý: chương, chủ đề, nhóm thuốc và 67 chuyên luận có đánh dấu
-- 61 bệnh lý theo ICD-10 có chẩn đoán phân biệt, dấu hiệu nguy hiểm, theo dõi
-- Thêm 30 mục kháng sinh và 4 sơ đồ mới; toàn bộ nội dung đã được duyệt chuyên môn
+- Liều dùng người lớn cho 67 chuyên luận thuốc: liều theo chỉ định, thời gian điều trị, liều tối đa, chỉnh liều suy thận – suy gan – người cao tuổi (đã duyệt)
+- Chống chỉ định chia hai mức tuyệt đối và thận trọng; xử trí quá liều
+- Công cụ ICU thêm aminophylin (Diaphyllin) và salbutamol truyền tĩnh mạch, 19 thuốc (đã duyệt)
+- Sơ đồ hiển thị full màn hình, tự co giãn theo thiết bị, chụm phóng to, vuốt chuyển hình
+- Bệnh lý chuyên sâu và gói sơ đồ 008 vẫn là bản nháp chờ thẩm định
 
 ## Cài đặt và cập nhật
 1. Lần đầu: tải APK, cho phép trình duyệt cài ứng dụng không qua cửa hàng, rồi mở tệp để cài.
