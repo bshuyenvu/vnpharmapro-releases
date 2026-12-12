@@ -1,16 +1,16 @@
 {
  "schema": 1,
  "package": "cloud.huyenvu.pharma",
- "versionCode": 781,
- "versionName": "7.8.1",
+ "versionCode": 790,
+ "versionName": "7.9.0",
  "minSdk": 23,
- "apk": "https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.8.1.apk",
- "sha256": "7f202bb5c81660851f142d3d6b45bdfb49f6f655b18fea892a8a6d1cc1495b5f",
+ "apk": "https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.9.0.apk",
+ "sha256": "81f146ce6bf09fbf5aaecfc9b107646da404df07d9c020c68f18a39c4552fb8d",
  "bytes": 4821773,
  "published": "2026-12-12",
  "notes": [
-  "Dùng thử tự động tăng từ 3 lên 7 ngày kể từ lần mở đầu tiên",
-  "Người đang dùng thử được tính lại theo mốc 7 ngày",
-  "Giữ nguyên toàn bộ nội dung dược lý, bệnh lý ICD-10 và công cụ ICU của 7.8.0"
+  "Nhận mã kích hoạt từ Admin chính thức 6.0.0, mã cũ vẫn giữ hiệu lực",
+  "Nhận gói thư viện ký số từ cả hai Admin",
+  "Dùng thử tự động 7 ngày; giữ nguyên nội dung dược lý, bệnh lý ICD-10 và công cụ ICU"
  ]
 }
