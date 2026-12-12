@@ -1,18 +1,17 @@
 {
  "schema": 1,
  "package": "cloud.huyenvu.pharma",
- "versionCode": 760,
- "versionName": "7.6.0",
+ "versionCode": 770,
+ "versionName": "7.7.0",
  "minSdk": 23,
- "apk": "https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.6.0.apk",
- "sha256": "6ea2bbfc9bc6771b3337d27a9935b9075bf2194d3808e8e9ed68b691a219e931",
- "bytes": 3964169,
+ "apk": "https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.7.0.apk",
+ "sha256": "d920e07527c4192afb4a006b2104258f7a8149056f81bdf689443d716d5fabf0",
+ "bytes": 4760333,
  "published": "2026-12-12",
  "notes": [
-  "Liều dùng người lớn cho 67 chuyên luận thuốc: liều theo chỉ định, thời gian điều trị, liều tối đa, chỉnh liều suy thận – suy gan – người cao tuổi (đã duyệt)",
-  "Chống chỉ định chia hai mức tuyệt đối và thận trọng; xử trí quá liều",
-  "Công cụ ICU thêm aminophylin (Diaphyllin) và salbutamol truyền tĩnh mạch, 19 thuốc (đã duyệt)",
-  "Sơ đồ hiển thị full màn hình, tự co giãn theo thiết bị, chụm phóng to, vuốt chuyển hình",
-  "Bệnh lý chuyên sâu và gói sơ đồ 008 vẫn là bản nháp chờ thẩm định"
+  "Thêm 33 bệnh ICD-10 (tổng 110): tim mạch, thần kinh, hô hấp, tiêu hóa – gan, thận – nội tiết, nhiễm trùng nhiệt đới (Whitmore, leptospira, sốt mò, thương hàn, uốn ván), rắn độc cắn, ngộ độc methanol",
+  "Thêm 20 sơ đồ lưu đồ tiếp cận bệnh (tổng 103 sơ đồ)",
+  "Toàn bộ 110 chuyên luận bệnh và các gói sơ đồ đã được duyệt chuyên môn",
+  "Liên kết bệnh – thuốc mở rộng; lối tắt Công cụ ICU cho block nhĩ thất và hạ kali máu"
  ]
 }
