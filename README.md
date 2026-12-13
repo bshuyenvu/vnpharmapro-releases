@@ -1,8 +1,11 @@
-# VNPharmaPro — Thư viện thuật ngữ y dược ngoại tuyến
+# VNPharmaPro — Thư viện lâm sàng ngoại tuyến (bệnh lý ICD-10, dược lý, hỗ trợ lâm sàng)
 
 **Phiên bản mới nhất: 7.10.0** (mã 7100, phát hành 2026-12-13)
 
-[Tải APK](https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.10.0.apk) · 4.8 MB · Android 6.0 trở lên
+**Link tải cố định (luôn là bản mới nhất):**
+https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_latest.apk
+
+[Tải đúng bản 7.10.0](https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.10.0.apk) · 4.8 MB · Android 6.0 trở lên
 
 SHA-256: `6de5a649e7bf913ea7eed9b3a5f47ce7ebc70cdb6878a38736df72889676df97`
 
