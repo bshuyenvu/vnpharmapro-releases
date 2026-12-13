@@ -1,15 +1,17 @@
 # VNPharmaPro — Thư viện thuật ngữ y dược ngoại tuyến
 
-**Phiên bản mới nhất: 7.9.0** (mã 790, phát hành 2026-12-12)
+**Phiên bản mới nhất: 7.10.0** (mã 7100, phát hành 2026-12-13)
 
-[Tải APK](https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.9.0.apk) · 4.6 MB · Android 6.0 trở lên
+[Tải APK](https://raw.githubusercontent.com/bshuyenvu/vnpharmapro-releases/main/apk/VNPharmaPro_7.10.0.apk) · 4.8 MB · Android 6.0 trở lên
 
-SHA-256: `81f146ce6bf09fbf5aaecfc9b107646da404df07d9c020c68f18a39c4552fb8d`
+SHA-256: `6de5a649e7bf913ea7eed9b3a5f47ce7ebc70cdb6878a38736df72889676df97`
 
 ## Thay đổi
-- Nhận mã kích hoạt từ Admin chính thức 6.0.0, mã cũ vẫn giữ hiệu lực
-- Nhận gói thư viện ký số từ cả hai Admin
-- Dùng thử tự động 7 ngày; giữ nguyên nội dung dược lý, bệnh lý ICD-10 và công cụ ICU
+- Bỏ phần thuật ngữ; thư viện lâm sàng theo 10 chuyên khoa (tách Da liễu, Mắt – Tai mũi họng)
+- 290 bệnh ICD-10 đã duyệt, có phân độ mức độ nặng trong chẩn đoán (161 bệnh)
+- 144 thuốc kèm liều điều trị, liều tiếp theo – chỉnh liều và đổi thuốc
+- Hỗ trợ lâm sàng: 21 thang điểm (thêm 5 thang nhi), 12 công thức
+- Hình minh họa chèn trực tiếp vào trang bệnh và trang thuốc
 
 ## Cài đặt và cập nhật
 1. Lần đầu: tải APK, cho phép trình duyệt cài ứng dụng không qua cửa hàng, rồi mở tệp để cài.
